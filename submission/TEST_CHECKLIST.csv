@@ -1,0 +1,10 @@
+TestID,Check,Expected,Actual,Status
+T01,375px,No horizontal scroll and mobile menu works,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T02,768px,Fluid cards and readable text,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T03,1440px,Matches reference hierarchy,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T04,1024px,Fluid intermediate layout,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T05,Keyboard,Visible focus and usable navigation,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T06,Links,All anchors and checklist work,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T07,Console,No errors during navigation,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T08,Build,npm run build succeeds,Not executed; npm install blocked by DNS (EAI_AGAIN).,Pending
+T09,Deployment,Live URL opens and assets load,Not deployed; account access required.,Pending

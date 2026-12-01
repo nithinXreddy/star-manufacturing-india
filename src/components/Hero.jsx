@@ -1,0 +1,3 @@
+import React from 'react';
+import s from './Hero.module.css';
+export default function Hero(){return <section className={`container ${s.hero}`} aria-labelledby="hero-title"><div><p className={s.eyebrow}>INDUSTRIAL SOLUTIONS</p><h1 id="hero-title">Built for the<br/>work ahead.</h1><p className={s.copy}>Manufacturing support for teams that value precision, planning and dependable execution.</p><a className={`button ${s.cta}`} href="#capabilities">Explore capabilities</a></div><img className={s.art} src="./assets/factory.svg" alt="Illustrated factory production line" width="640" height="420"/></section>}

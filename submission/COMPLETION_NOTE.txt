@@ -1,0 +1,7 @@
+STAR MANUFACTURING INDIA — SUBMISSION DRAFT
+Job ID: G3CFsDMsYlpsrygVJsFZ
+Private GitHub URL: [insert verified URL]
+Live deployment URL: [insert verified URL]
+Implementation: React components, CSS modules, original assets and specified destinations included.
+Pending: npm install, production build, browser checks, deployment, reviewer repository access and Drive sharing. Registry DNS failure prevented local dependency installation.
+Do not submit as final until checks are completed and links verified.
